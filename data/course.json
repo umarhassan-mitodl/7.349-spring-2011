@@ -1,0 +1,52 @@
+{
+  "term": "Spring",
+  "year": "2011",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Science",
+      "Biology",
+      "Stem Cells"
+    ],
+    [
+      "Health and Medicine",
+      "Functional Genomics"
+    ],
+    [
+      "Health and Medicine",
+      "Biomedicine"
+    ]
+  ],
+  "legacy_uid": "89a4a2c9-3e06-dbb5-a6a9-d74c666d95e1",
+  "instructors": {
+    "content": [
+      "3c299600-246f-74ec-7fed-77618275ccae",
+      "b4f5c03d-3a60-082b-9613-c26cbdb534f0"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "9d2dc861-a9c4-d22a-a8b8-9412348e1bfb",
+    "website": "7-349-stem-cells-a-cure-or-disease-spring-2011"
+  },
+  "course_title": "Stem Cells: A Cure or Disease?",
+  "hide_download": true,
+  "course_description": "Have you ever considered going to a pharmacy to order some new cardiomyocytes (heart muscle cells) for your ailing heart? It might sound crazy, but recent developments in stem cell science have made this concept not so futuristic. In this course, we will explore the underlying biology behind the idea of using stem cells to treat disease, specifically analyzing the mechanisms that enable a single genome to encode multiple cell states ranging from neurons to fibroblasts to T cells. Overall, we hope to provide a comprehensive overview of this exciting new field of research and its clinical relevance.\n\nThis course is one of many [Advanced Undergraduate Seminars](https://biology.mit.edu/undergraduate/course_listings/advanced_undergraduate_seminars) offered by the Biology Department at MIT. These seminars are tailored for students with an interest in using primary research literature to discuss and learn about current biological research in a highly interactive setting. Many instructors of the Advanced Undergraduate Seminars are postdoctoral scientist_s_ with a strong interest in teaching.\n",
+  "department_numbers": [
+    "7"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "7.349",
+  "course_image_thumbnail": {
+    "content": "0ff7c786-2573-9d79-0fc0-32dc7ff9609a",
+    "website": "7-349-stem-cells-a-cure-or-disease-spring-2011"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [],
+  "site_uid": "4722c0ba-bec2-4b54-bdb8-d5ffea0d0500",
+  "site_short_id": "7.349-spring-2011",
+  "site_url_path": "courses/7-349-stem-cells-a-cure-or-disease-spring-2011",
+  "title": "Course Metadata"
+}
