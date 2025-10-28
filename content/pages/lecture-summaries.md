@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides the schedule of lecture topics along with summaries
   of each lecture.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection
@@ -97,15 +95,15 @@ ES cell research is a quickly evolving field. We will discuss recent technologic
 {{< tdopen >}}
 
 
-Field Trip: Stem Cells Seminar – [MIT Biology Colloqium](http://mit.edu/biology/www/biology/colloquium.html)
+Field Trip: Stem Cells Seminar – {{% resource_link "805ddc59-8c57-430f-b0b6-e42fb2f31b17" "MIT Biology Colloqium" %}}
 
-Speaker: [Judith Kimble, University of Wisconsin](http://www.biochem.wisc.edu/faculty/kimble/) – "An RNA regulatory network controls C. elegans germline stem cells."
+Speaker: {{% resource_link "43f6ee43-41f2-44c7-8e82-ea38805eeff1" "Judith Kimble, University of Wisconsin" %}} – "An RNA regulatory network controls C. elegans germline stem cells."
 
 Papers:
 
-Kershncer, A.M., and J. Kimble. "[Genome-wide Analysis of mRNA Targets for _Caenorhabditis elegans_ FBF, a Conserved Stem Cell Regulator.](http://www.ncbi.nlm.nih.gov/pubmed/20142496)" _Proc Natl Acad Sci USA_ 107, no. 8 (23 February 2010): 3936-41.
+Kershncer, A.M., and J. Kimble. "{{% resource_link "e3663a81-e9df-42b0-b84c-08d7effd117d" "Genome-wide Analysis of mRNA Targets for _Caenorhabditis elegans_ FBF, a Conserved Stem Cell Regulator." %}}" _Proc Natl Acad Sci USA_ 107, no. 8 (23 February 2010): 3936-41.
 
-Morgan, C.T., M.H. Lee, J. Kimble. "[Chemical Reprogramming of _Caenorhabditis elegans_ germ fate.](http://www.ncbi.nlm.nih.gov/pubmed/20081824)" _Nat Chem Biol._ 6, no. 2 (February 2010): 102-4.
+Morgan, C.T., M.H. Lee, J. Kimble. "{{% resource_link "916684c5-69e3-40fe-a9f4-77de988d0a22" "Chemical Reprogramming of _Caenorhabditis elegans_ germ fate." %}}" _Nat Chem Biol._ 6, no. 2 (February 2010): 102-4.
 
 
 {{< tdclose >}}
